@@ -1,0 +1,86 @@
+# SBOX — 2001 Edition
+
+A single-file HTML5 recreation of the **2001 Original Xbox dashboard**, rebuilt as a game launcher — the emerald orb, the geodesic wireframe sphere, the curved green energy tubes, the blade tabs on an arc, the CRT scanlines, the boot animation, even the synthesized startup soundscape. Everything lives in **one `index.html` file** (~30 MB). No install, no server: download it, double-click it, and it runs in your browser.
+
+**12 playable games**, including real embedded engines (DOOM, Quake, Prince of Persia), a full 3D sports game, a drag-and-drop retro cartridge slot, and a streaming open-world San Andreas.
+
+![Main dashboard](screenshots/02-main.png)
+
+## Download
+
+Grab [`index.html`](index.html) from this repo (or the latest raw file at
+`https://raw.githubusercontent.com/chasejjjjjj/Lanschool/vibe/xbox-dashboard-launcher-a72be7/index.html`)
+and open it in Chrome, Edge or Firefox. That's it.
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Boot](screenshots/01-boot.png) | ![Games](screenshots/03-games.png) |
+| **Boot** — skippable boot reveal into the orb | **Games blade** — installed titles, 3D wireframe preview |
+| ![Store](screenshots/04-store.png) | ![DOOM](screenshots/05-doom.png) |
+| **Store** — install games to the console hard drive | **DOOM** — Chocolate Doom WASM + Freedoom, 100% offline |
+| ![Cartridge](screenshots/06-cartridge.png) | ![NES](screenshots/07-nes.png) |
+| **Cartridge Slot** — drag & drop any NES/SNES ROM | **NES** — real JSNES emulation, fully offline |
+| ![San Andreas](screenshots/08-sanandreas.png) | |
+| **San Andreas** — the browser open-world re-creation, streamed live | |
+
+## The library (12 titles)
+
+| # | Game | Type | Engine |
+|---|------|------|--------|
+| 1 | ORBITAL PONG | Arcade | Built-in canvas |
+| 2 | VECTOR ASTEROIDS | Shooter | Built-in canvas |
+| 3 | REACTOR SNAKE | Classic | Built-in canvas |
+| 4 | LOGO BREAKOUT | Arcade | Built-in canvas |
+| 5 | UNDER THE LIGHTS | Football sim | Embedded in the file |
+| 6 | ATL NIGHTRUN | Racing | Embedded in the file |
+| 7 | SBOX STREETBALL 3v3 | 3D sports | Hand-built Three.js |
+| 8 | DOOM | FPS | Chocolate Doom (WASM) + Freedoom Phase 1 — embedded, offline |
+| 9 | PRINCE OF PERSIA | Platformer | SDLPoP (WASM) — embedded, offline |
+| 10 | QUAKE | FPS | WinQuake (WASM) + shareware episode — embedded, offline |
+| 11 | CARTRIDGE SLOT | NES / SNES | JSNES (embedded, offline) + snes9x core (CDN) — **drag & drop your own ROMs** |
+| 12 | SAN ANDREAS | Open world | [teozeng.dev/web-gta](https://teozeng.dev/web-gta/) streamed live — needs internet |
+
+## Console features
+
+- **Store** — games install "to the console" (localStorage), nothing touches your computer
+- **Memory blade** — gamer profiles with per-profile high scores, saves and achievements
+- **Achievements** — pop up on-screen, tracked per profile (game-specific ones too, like `CARTRIDGE INSERTED`)
+- **Info blade** — system panel with lifetime stats
+- **Settings** — CRT scanlines, master volume, orb pulse speed
+- **Boot sequence** — flubber-style intro into the SBOX logo, skippable with ENTER
+- **Procedural audio** — the whole soundscape is synthesized live with Web Audio; no sound files
+- **Controls** — ↑↓/W S navigate · ENTER confirm · ESC back · mouse fully supported
+
+## Cartridge Slot (your games, your files)
+
+Drag & drop any ROM onto the INSERT CARTRIDGE screen and it boots instantly:
+
+- **NES:** `.nes` → JSNES engine is embedded, works fully offline
+- **SNES:** `.smc` / `.sfc` / `.fig` → snes9x core (loads from CDN on first boot, then cached)
+- NES controls: Arrows · X = A · Z = B · ENTER = START · CTRL = SELECT · S/A = turbo
+- ROMs are processed entirely in memory — they never leave your machine
+- Zips must be unzipped first
+
+## Version history
+
+| Version | What was added |
+|---|---|
+| **v1** | The full 2001 Xbox dashboard replica: emerald orb, geodesic wireframe sphere, curved energy tubes, curved blade tabs on an arc, camera zoom transitions, CRT scanlines/vignette, Rajdhani font, skippable boot intro, synthesized soundscape, keyboard + mouse, 4 built-in games with high scores and a `MY_GAMES` registry so anyone can add their own game in 2 steps |
+| **v2** | **Sbox rebrand**: SBOX boot logo before the orb, the game **STORE** (console starts empty, games install to it via localStorage), **gamer profiles** in the Memory blade |
+| **v2.1** | v1-style boot reveal restored; boot glitch fixed |
+| **v2.2 / v3** | Xbox **logo breakout** game; **UNDER THE LIGHTS** (embedded football sim) and **ATL NIGHTRUN** (embedded street racing); **achievements**; **persistent saves** for iframe games (per-profile storage shim); INFO panel V3 |
+| **v4** | **DOOM** — Chocolate Doom compiled to WebAssembly + Freedoom Phase 1, gzip+base64 embedded so it runs 100% offline |
+| **v5** | **PRINCE OF PERSIA** — SDLPoP WASM engine embedded; the 1989 classic, all 13 levels |
+| **v6** | **QUAKE** — WinQuake WASM + the full shareware episode, embedded |
+| **v7** | **SBOX STREETBALL 3v3** — a hand-built Three.js 3v3 half-court basketball game with CPU opponents, shot clock, steals, blocks, 3-pointers, first to 11 |
+| **v8** | **CARTRIDGE SLOT** — drag & drop NES/SNES emulation as a game; JSNES engine embedded; keyboard-focus fix for all iframe games |
+| **v9** | **SAN ANDREAS** — Sir-Teo's browser San Andreas re-creation streamed live from teozeng.dev inside the dashboard (not embedded: it ships Rockstar's original game data, so Sbox links to the author's own site instead of copying anything) |
+
+## Tech notes
+
+- **One file.** Every embedded engine (DOOM, PoP, Quake, JSNES) is gzip+base64-packed into the HTML and decompressed in the browser with `DecompressionStream` at boot.
+- **Three.js r128** renders the dashboard itself (orb, blades, preview boxes, camera moves).
+- **No build step, no server, no dependencies to install** — the file is the app.
+- The original project lives at [chasejjjjjj/Lanschool](https://github.com/chasejjjjjj/Lanschool) (see PR #1 for the full build log); this repo holds the shipped version.
