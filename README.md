@@ -2,7 +2,7 @@
 
 A single-file HTML5 recreation of the **2001 Original Xbox dashboard**, rebuilt as a game launcher — the emerald orb, the geodesic wireframe sphere, the curved green energy tubes, the blade tabs on an arc, the CRT scanlines, the boot animation, even the synthesized startup soundscape. Everything lives in **one `index.html` file** (~30 MB). No install, no server: download it, double-click it, and it runs in your browser.
 
-**12 playable games**, including real embedded engines (DOOM, Quake, Prince of Persia), a full 3D sports game, a drag-and-drop retro cartridge slot, and a streaming open-world San Andreas.
+**13 playable games**, including real embedded engines (DOOM, Quake, Prince of Persia), a full 3D sports game, a drag-and-drop retro cartridge slot, and streaming open-world San Andreas and GTA V.
 
 ![Main dashboard](screenshots/02-main.png)
 
@@ -22,10 +22,10 @@ and open it in Chrome, Edge or Firefox. That's it.
 | **Store** — install games to the console hard drive | **DOOM** — Chocolate Doom WASM + Freedoom, 100% offline |
 | ![Cartridge](screenshots/06-cartridge.png) | ![NES](screenshots/07-nes.png) |
 | **Cartridge Slot** — drag & drop any NES/SNES ROM | **NES** — real JSNES emulation, fully offline |
-| ![San Andreas](screenshots/08-sanandreas.png) | |
-| **San Andreas** — the browser open-world re-creation, streamed live | |
+| ![San Andreas](screenshots/08-sanandreas.png) | ![GTA V](screenshots/09-gta5.png) |
+| **San Andreas** — the browser open-world re-creation, streamed live | **GTA V** — the famous browser port, streamed live from playgta5.com |
 
-## The library (12 titles)
+## The library (13 titles)
 
 | # | Game | Type | Engine |
 |---|------|------|--------|
@@ -41,6 +41,7 @@ and open it in Chrome, Edge or Firefox. That's it.
 | 10 | QUAKE | FPS | WinQuake (WASM) + shareware episode — embedded, offline |
 | 11 | CARTRIDGE SLOT | NES / SNES | JSNES (embedded, offline) + snes9x core (CDN) — **drag & drop your own ROMs** |
 | 12 | SAN ANDREAS | Open world | [teozeng.dev/web-gta](https://teozeng.dev/web-gta/) streamed live — needs internet |
+| 13 | GTA V | Open world | [playgta5.com](https://playgta5.com/) streamed live — needs internet + a strong PC (~700 MB first load) |
 
 ## Console features
 
@@ -77,6 +78,7 @@ Drag & drop any ROM onto the INSERT CARTRIDGE screen and it boots instantly:
 | **v7** | **SBOX STREETBALL 3v3** — a hand-built Three.js 3v3 half-court basketball game with CPU opponents, shot clock, steals, blocks, 3-pointers, first to 11 |
 | **v8** | **CARTRIDGE SLOT** — drag & drop NES/SNES emulation as a game; JSNES engine embedded; keyboard-focus fix for all iframe games |
 | **v9** | **SAN ANDREAS** — Sir-Teo's browser San Andreas re-creation streamed live from teozeng.dev inside the dashboard (not embedded: it ships Rockstar's original game data, so Sbox links to the author's own site instead of copying anything) |
+| **v10** | **GTA V** — the famous browser GTA V port streamed live from playgta5.com inside the dashboard: Story Mode, Sandbox Mode, Multiplayer. Experimental port — needs internet, a strong PC, and a ~700 MB first-load stream |
 
 ## Tech notes
 
