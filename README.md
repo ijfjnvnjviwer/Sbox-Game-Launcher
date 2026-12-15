@@ -9,7 +9,7 @@ A single-file HTML5 recreation of the **2001 Original Xbox dashboard**, rebuilt 
 ## Download
 
 Grab [`index.html`](index.html) from this repo
-(or the raw file at `https://raw.githubusercontent.com/chasejjjjjj/Sbox-/main/index.html`)
+(or the raw file at `https://raw.githubusercontent.com/ijfjnvnjviwer/Sbox-Game-Launcher/main/index.html`)
 and open it in Chrome, Edge or Firefox. That's it.
 
 ## Screenshots
@@ -97,4 +97,4 @@ Drag & drop any ROM onto the INSERT CARTRIDGE screen and it boots instantly:
 - **One file.** Every embedded engine (DOOM, PoP, Quake, JSNES) is gzip+base64-packed into the HTML and decompressed in the browser with `DecompressionStream` at boot.
 - **Three.js r128** renders the dashboard itself (orb, blades, preview boxes, camera moves).
 - **No build step, no server, no dependencies to install** — the file is the app.
-- The original project lives at [chasejjjjjj/Lanschool](https://github.com/chasejjjjjj/Lanschool) (see PR #1 for the full build log); this repo holds the shipped version.
+- The project was originally built in the Lanschool repo (development log preserved in the PR history); this repo is its home and holds the shipped version.
