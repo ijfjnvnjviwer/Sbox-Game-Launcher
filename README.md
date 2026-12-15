@@ -2,7 +2,7 @@
 
 A single-file HTML5 recreation of the **2001 Original Xbox dashboard**, rebuilt as a game launcher — the emerald orb, the geodesic wireframe sphere, the curved green energy tubes, the blade tabs on an arc, the CRT scanlines, the boot animation, even the synthesized startup soundscape. Everything lives in **one `index.html` file** (~30 MB). No install, no server: download it, double-click it, and it runs in your browser.
 
-**13 playable games**, including real embedded engines (DOOM, Quake, Prince of Persia), a full 3D sports game, a drag-and-drop retro cartridge slot, and streaming open-world classics — San Andreas and GTA III.
+**14 playable games**, including real embedded engines (DOOM, Quake, Prince of Persia), a full 3D sports game, a drag-and-drop retro cartridge slot, and streaming open-world classics — San Andreas and GTA III — and **Half-Life** itself on the Xash3D engine.
 
 ![Main dashboard](screenshots/02-main.png)
 
@@ -24,6 +24,8 @@ and open it in Chrome, Edge or Firefox. That's it.
 | **Cartridge Slot** — drag & drop any NES/SNES ROM | **NES** — real JSNES emulation, fully offline |
 | ![San Andreas](screenshots/08-sanandreas.png) | ![GTA III](screenshots/10-gta3.png) |
 | **San Andreas** — the browser open-world re-creation, streamed live | **GTA III** — Liberty City 2001, streamed via the built-in server picker |
+| ![Half-Life](screenshots/12-halflife.png) | |
+| **Half-Life** — the real 1998 Valve classic on the Xash3D engine, streamed via jsDelivr and playable inside the dashboard | |
 
 ## The library (13 titles)
 
@@ -42,6 +44,7 @@ and open it in Chrome, Edge or Firefox. That's it.
 | 11 | CARTRIDGE SLOT | NES / SNES | JSNES (embedded, offline) + snes9x core (CDN) — **drag & drop your own ROMs** |
 | 12 | SAN ANDREAS | Open world | [teozeng.dev/web-gta](https://teozeng.dev/web-gta/) streamed live — needs internet |
 | 13 | GTA III | Open world | Built-in **server picker with 6 servers** — JSDELIVR CDN ×3 mirror domains (recommended, streams via mainstream dev CDNs), GITHACK, Browser Edition, QUENQ GTA. Full Liberty City on the re3 WebAssembly engine, radio stations, cheats and browser saves. Needs internet |
+| 14 | HALF-LIFE | FPS · 1998 classic | Built-in **server picker** — the real Valve game on the **Xash3D** engine (open-source GoldSrc re-implementation), streamed from jsDelivr (3 mirror domains) with an Opposing Force option. ~214 MB first load, cached in the browser after. Needs internet |
 
 ## Console features
 
@@ -87,6 +90,7 @@ Drag & drop any ROM onto the INSERT CARTRIDGE screen and it boots instantly:
 | **v16** | **GTA IV honestly labeled HOME PC ONLY** — after investigating every route (blocked hosts, the data server's lack of CORS/public mirror, and the port's WebGPU/threads/7 GB hardware requirements), the picker and store now state plainly that it cannot run on school laptops, and point school users to GTA III |
 | **v17** | **GTA IV removed · GTA V returns** — GTA IV deleted per request; GTA V comes back as a built-in picker (playgta5.com + fiveplay.lol mirror) that opens the game in its **own tab**, because the engine's own boot code requires cross-origin isolation (`crossOriginIsolated`) + WebGPU and refuses to run embedded. HOME PC ONLY; San Andreas and GTA III untouched |
 | **v18** | **GTA V removed** per request. **Fallout investigated honestly** — Fallout 3 (2008) has no browser port (its Gamebryo engine was never recompiled for the web, and no browser emulator can run it), and the original 1997 Fallout on dos.zone was offered but declined; library back to 13 titles |
+| **v19** | **HALF-LIFE** — the 14th title and a huge one: the real 1998 Valve classic running on the Xash3D engine (open-source GoldSrc re-implementation), loaded through a built-in server picker (jsDelivr CDN ×3 + Opposing Force + GitHub Pages direct). Verified boot: the actual Half-Life main menu renders inside the dashboard |
 
 ## Tech notes
 
