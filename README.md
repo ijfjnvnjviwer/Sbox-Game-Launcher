@@ -41,7 +41,7 @@ and open it in Chrome, Edge or Firefox. That's it.
 | 10 | QUAKE | FPS | WinQuake (WASM) + shareware episode — embedded, offline |
 | 11 | CARTRIDGE SLOT | NES / SNES | JSNES (embedded, offline) + snes9x core (CDN) — **drag & drop your own ROMs** |
 | 12 | SAN ANDREAS | Open world | [teozeng.dev/web-gta](https://teozeng.dev/web-gta/) streamed live — needs internet |
-| 13 | GTA III | Open world | [gta3.fiveplay.lol](https://gta3.fiveplay.lol/) streamed live on the re3 WebAssembly engine — full Liberty City, radio stations, cheats and browser saves. Needs internet. Mirror: wasmarcade.com/gta3 |
+| 13 | GTA III | Open world | Built-in **server picker with 4 servers** — GITHACK CDN (recommended, school-safe), wasm.rip, Browser Edition, QUENQ GTA. Full Liberty City on the re3 WebAssembly engine, radio stations, cheats and browser saves. Needs internet |
 
 ## Console features
 
@@ -80,7 +80,8 @@ Drag & drop any ROM onto the INSERT CARTRIDGE screen and it boots instantly:
 | **v9** | **SAN ANDREAS** — Sir-Teo's browser San Andreas re-creation streamed live from teozeng.dev inside the dashboard (not embedded: it ships Rockstar's original game data, so Sbox links to the author's own site instead of copying anything) |
 | **v10** | **GTA V** — the famous browser GTA V port streamed live from playgta5.com inside the dashboard: Story Mode, Sandbox Mode, Multiplayer. Experimental port — needs internet, a strong PC, and a ~700 MB first-load stream |
 | **v11** | **OPEN IN BROWSER TAB** — one-click fallback button for streamed games (later removed in v12) |
-| **v12** | **GTA V removed · GTA III added** — Liberty City 2001 streamed live from gta3.fiveplay.lol on the re3 WebAssembly engine (13th title); open-in-tab button removed; store/downloads slimmed down. Note: GTA III ships Rockstar's copyrighted data, so like San Andreas it streams from the host's servers rather than being embedded |
+| **v12** | **GTA V removed · GTA III added** — Liberty City 2001 on the re3 WebAssembly engine (13th title); open-in-tab button removed. GTA III ships Rockstar's copyrighted data, so like San Andreas it streams from host servers rather than being embedded |
+| **v13** | **GTA III server picker** — game now opens a built-in Sbox-styled server screen with 4 selectable servers (GITHACK CDN / wasm.rip / Browser Edition / QUENQ GTA), so if one domain is blocked on a school network you just launch again and pick another. Recommended server streams from raw.githack.com, a generic GitHub CDN that most filters don't block |
 
 ## Tech notes
 
