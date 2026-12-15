@@ -2,7 +2,7 @@
 
 A single-file HTML5 recreation of the **2001 Original Xbox dashboard**, rebuilt as a game launcher — the emerald orb, the geodesic wireframe sphere, the curved green energy tubes, the blade tabs on an arc, the CRT scanlines, the boot animation, even the synthesized startup soundscape. Everything lives in **one `index.html` file** (~30 MB). No install, no server: download it, double-click it, and it runs in your browser.
 
-**13 playable games**, including real embedded engines (DOOM, Quake, Prince of Persia), a full 3D sports game, a drag-and-drop retro cartridge slot, and streaming open-world San Andreas and GTA III.
+**14 playable games**, including real embedded engines (DOOM, Quake, Prince of Persia), a full 3D sports game, a drag-and-drop retro cartridge slot, and streaming open-world classics — San Andreas, GTA III and GTA IV.
 
 ![Main dashboard](screenshots/02-main.png)
 
@@ -23,7 +23,9 @@ and open it in Chrome, Edge or Firefox. That's it.
 | ![Cartridge](screenshots/06-cartridge.png) | ![NES](screenshots/07-nes.png) |
 | **Cartridge Slot** — drag & drop any NES/SNES ROM | **NES** — real JSNES emulation, fully offline |
 | ![San Andreas](screenshots/08-sanandreas.png) | ![GTA III](screenshots/10-gta3.png) |
-| **San Andreas** — the browser open-world re-creation, streamed live | **GTA III** — Liberty City 2001, streamed live from gta3.fiveplay.lol on the re3 engine |
+| **San Andreas** — the browser open-world re-creation, streamed live | **GTA III** — Liberty City 2001, streamed via the built-in server picker |
+| ![GTA IV](screenshots/11-gta4.png) | |
+| **GTA IV** — the real Xbox 360 game recompiled for the browser, via the built-in server picker | |
 
 ## The library (13 titles)
 
@@ -42,6 +44,7 @@ and open it in Chrome, Edge or Firefox. That's it.
 | 11 | CARTRIDGE SLOT | NES / SNES | JSNES (embedded, offline) + snes9x core (CDN) — **drag & drop your own ROMs** |
 | 12 | SAN ANDREAS | Open world | [teozeng.dev/web-gta](https://teozeng.dev/web-gta/) streamed live — needs internet |
 | 13 | GTA III | Open world | Built-in **server picker with 6 servers** — JSDELIVR CDN ×3 mirror domains (recommended, streams via mainstream dev CDNs), GITHACK, Browser Edition, QUENQ GTA. Full Liberty City on the re3 WebAssembly engine, radio stations, cheats and browser saves. Needs internet |
+| 14 | GTA IV | Open world / WebGPU | Built-in **server picker** — INXANITY Player (plays on-page) + Nonstop Games backup. The real Xbox 360 game recompiled to WebAssembly/WebGPU. **Heavy:** strong PC + Chrome/Edge with WebGPU + ~7 GB first install; will not run on school Chromebooks |
 
 ## Console features
 
@@ -83,6 +86,7 @@ Drag & drop any ROM onto the INSERT CARTRIDGE screen and it boots instantly:
 | **v12** | **GTA V removed · GTA III added** — Liberty City 2001 on the re3 WebAssembly engine (13th title); open-in-tab button removed. GTA III ships Rockstar's copyrighted data, so like San Andreas it streams from host servers rather than being embedded |
 | **v13** | **GTA III server picker** — game opens a built-in Sbox-styled server screen, so if one domain is blocked on a school network you just launch again and pick another |
 | **v14** | **GTA III CDN loader** — the game now streams from **jsDelivr** (three mirror domains: cdn / fastly / gcore.jsdelivr.net) via a CORS fetch + `<base>` injection loader, after githack was blocked on the user's school network. Verified boot: the GTA III main menu renders inside the dashboard |
+| **v15** | **GTA IV** — the 14th title. The real Xbox 360 game (Liberty Recompiled) rebuilt for WebAssembly/WebGPU, launched from a built-in server picker (INXANITY Player + Nonstop Games). Very heavy: strong PC, Chrome/Edge with WebGPU, ~7 GB first install |
 
 ## Tech notes
 
