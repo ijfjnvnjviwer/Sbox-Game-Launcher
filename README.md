@@ -8,8 +8,8 @@ A single-file HTML5 recreation of the **2001 Original Xbox dashboard**, rebuilt 
 
 ## Download
 
-Grab [`index.html`](index.html) from this repo (or the latest raw file at
-`https://raw.githubusercontent.com/chasejjjjjj/Lanschool/vibe/xbox-dashboard-launcher-a72be7/index.html`)
+Grab [`index.html`](index.html) from this repo
+(or the raw file at `https://raw.githubusercontent.com/chasejjjjjj/Sbox-/main/index.html`)
 and open it in Chrome, Edge or Firefox. That's it.
 
 ## Screenshots
