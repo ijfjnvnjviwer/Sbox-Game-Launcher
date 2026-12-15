@@ -44,7 +44,7 @@ and open it in Chrome, Edge or Firefox. That's it.
 | 11 | CARTRIDGE SLOT | NES / SNES | JSNES (embedded, offline) + snes9x core (CDN) — **drag & drop your own ROMs** |
 | 12 | SAN ANDREAS | Open world | [teozeng.dev/web-gta](https://teozeng.dev/web-gta/) streamed live — needs internet |
 | 13 | GTA III | Open world | Built-in **server picker with 6 servers** — JSDELIVR CDN ×3 mirror domains (recommended, streams via mainstream dev CDNs), GITHACK, Browser Edition, QUENQ GTA. Full Liberty City on the re3 WebAssembly engine, radio stations, cheats and browser saves. Needs internet |
-| 14 | GTA IV | Open world / WebGPU | Built-in **server picker** — INXANITY Player (plays on-page) + Nonstop Games backup. The real Xbox 360 game recompiled to WebAssembly/WebGPU. **Heavy:** strong PC + Chrome/Edge with WebGPU + ~7 GB first install; will not run on school Chromebooks |
+| 14 | GTA IV | Open world · **HOME PC ONLY** | Built-in **server picker** — INXANITY Player (plays on-page) + Nonstop Games backup. The real Xbox 360 game recompiled to WebAssembly/WebGPU. Needs a strong PC with WebGPU + ~7 GB first install — **cannot run on school laptops** (hardware limits, and the player sites are commonly blocked); play at home, use GTA III at school |
 
 ## Console features
 
@@ -87,6 +87,7 @@ Drag & drop any ROM onto the INSERT CARTRIDGE screen and it boots instantly:
 | **v13** | **GTA III server picker** — game opens a built-in Sbox-styled server screen, so if one domain is blocked on a school network you just launch again and pick another |
 | **v14** | **GTA III CDN loader** — the game now streams from **jsDelivr** (three mirror domains: cdn / fastly / gcore.jsdelivr.net) via a CORS fetch + `<base>` injection loader, after githack was blocked on the user's school network. Verified boot: the GTA III main menu renders inside the dashboard |
 | **v15** | **GTA IV** — the 14th title. The real Xbox 360 game (Liberty Recompiled) rebuilt for WebAssembly/WebGPU, launched from a built-in server picker (INXANITY Player + Nonstop Games). Very heavy: strong PC, Chrome/Edge with WebGPU, ~7 GB first install |
+| **v16** | **GTA IV honestly labeled HOME PC ONLY** — after investigating every route (blocked hosts, the data server's lack of CORS/public mirror, and the port's WebGPU/threads/7 GB hardware requirements), the picker and store now state plainly that it cannot run on school laptops, and point school users to GTA III |
 
 ## Tech notes
 
