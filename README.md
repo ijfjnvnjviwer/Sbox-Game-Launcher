@@ -41,7 +41,7 @@ and open it in Chrome, Edge or Firefox. That's it.
 | 10 | QUAKE | FPS | WinQuake (WASM) + shareware episode — embedded, offline |
 | 11 | CARTRIDGE SLOT | NES / SNES | JSNES (embedded, offline) + snes9x core (CDN) — **drag & drop your own ROMs** |
 | 12 | SAN ANDREAS | Open world | [teozeng.dev/web-gta](https://teozeng.dev/web-gta/) streamed live — needs internet |
-| 13 | GTA V | Open world | [playgta5.com](https://playgta5.com/) streamed live — needs internet + a strong PC (~700 MB first load) |
+| 13 | GTA V | Open world | [playgta5.com](https://playgta5.com/) streamed live — needs internet + a strong PC (~700 MB first load); if the frame stalls, use **OPEN IN BROWSER TAB** |
 
 ## Console features
 
@@ -79,6 +79,7 @@ Drag & drop any ROM onto the INSERT CARTRIDGE screen and it boots instantly:
 | **v8** | **CARTRIDGE SLOT** — drag & drop NES/SNES emulation as a game; JSNES engine embedded; keyboard-focus fix for all iframe games |
 | **v9** | **SAN ANDREAS** — Sir-Teo's browser San Andreas re-creation streamed live from teozeng.dev inside the dashboard (not embedded: it ships Rockstar's original game data, so Sbox links to the author's own site instead of copying anything) |
 | **v10** | **GTA V** — the famous browser GTA V port streamed live from playgta5.com inside the dashboard: Story Mode, Sandbox Mode, Multiplayer. Experimental port — needs internet, a strong PC, and a ~700 MB first-load stream |
+| **v11** | **OPEN IN BROWSER TAB** — streamed games (GTA V, San Andreas) get a one-click button in the top HUD that opens them in a full, dedicated browser tab. If the embedded frame ever stalls (browser cross-origin isolation limits), this is the guaranteed full-screen path |
 
 ## Tech notes
 
