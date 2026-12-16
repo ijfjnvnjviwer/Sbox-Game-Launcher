@@ -277,6 +277,9 @@ function cdn(base){
     return r.text();
   }).then(function(html){
     html=html.replace(/<head([^>]*)>/i,'<head$1><base href="'+base+'">');
+    html=html.split('Element.prototype.requestFullscreen').join('var __fsx');
+    html=html.split('</head>').join('<style>canvas.emscripten{width:100vw!important;height:100vh!important;object-fit:contain}</style></head>');
+    html=html.split('</body>').join('<script>(function(){document.addEventListener("click",function(){try{var el=document.documentElement;if(!document.fullscreenElement&&!document.webkitFullscreenElement){var p=el.requestFullscreen?el.requestFullscreen():null;if(p&&p.catch)p.catch(function(){});}}catch(e){}});})();<'+'/script></body>');
     document.open();document.write(html);document.close();
   }).catch(function(e){
     try{document.getElementById('msg').style.display='none';}catch(e2){}
